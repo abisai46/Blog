@@ -1,0 +1,233 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "email": "abinash.g.2024@rkmshome.org",
+      "username": "abinash_g",
+      "displayName": "Abinash G.",
+      "bio": "Lead Writer and Admin of the Blogging Platform. Software engineer, design enthusiast, and educator.",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "role": "admin",
+      "socialLinks": {
+        "twitter": "twitter.com/abinash",
+        "github": "github.com/abinash",
+        "linkedin": "linkedin.com/in/abinash"
+      },
+      "followersCount": 1420,
+      "followingCount": 310,
+      "bookmarks": [
+        "a1"
+      ],
+      "following": [
+        "u1"
+      ],
+      "createdAt": "2026-05-09T12:31:42.394Z"
+    },
+    {
+      "id": "u1",
+      "email": "sarah.j@example.com",
+      "username": "sarah_jenkins",
+      "displayName": "Sarah Jenkins",
+      "bio": "Tech journalist covering the intersection of AI, cognitive science, and human behavior. Creative Director.",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
+      "role": "user",
+      "socialLinks": {
+        "twitter": "twitter.com/sarah",
+        "website": "sarahj.me"
+      },
+      "followersCount": 940,
+      "followingCount": 180,
+      "bookmarks": [],
+      "following": [],
+      "createdAt": "2026-05-19T12:31:42.395Z"
+    },
+    {
+      "id": "u2",
+      "email": "alex.r@example.com",
+      "username": "alex_rivera",
+      "displayName": "Alex Rivera",
+      "bio": "Fullstack Software Architect. Writing deep-dives on React, Node.js development, and microservices.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "role": "user",
+      "socialLinks": {
+        "github": "github.com/alexrivera"
+      },
+      "followersCount": 520,
+      "followingCount": 95,
+      "bookmarks": [],
+      "following": [],
+      "createdAt": "2026-05-24T12:31:42.395Z"
+    }
+  ],
+  "passwordHashes": {
+    "u-admin": "$2b$10$k4ajp4q/jr51rNR9Ve5iu.z03L9T6tiDfvi0Abj65xWCGDBi.9PSi",
+    "u1": "$2b$10$k4ajp4q/jr51rNR9Ve5iu.cNh4eAkPd3kL/Xx5m34XL1gnfU8lVa6",
+    "u2": "$2b$10$k4ajp4q/jr51rNR9Ve5iu..IEprRctkpBb24xw6mYgKIpjBeHEb9u"
+  },
+  "articles": [
+    {
+      "id": "a-emma",
+      "slug": "emma-mattress-better-sleep-better-comfort",
+      "title": "Emma Mattress: Better Sleep, Better Comfort",
+      "subtitle": "Emma Mattress is one of the world's leading sleep brands, known for its comfort, innovation, and quality.",
+      "content": "Emma Mattress is one of the world's leading sleep brands, known for its comfort, innovation, and quality.\n\n### Key Highlights of Emma Mattress\n\n* Founded in 2015 in Frankfurt, Germany.\n* Started with a mission to help people achieve better sleep.\n* Offers a 100-night free trial for customers.\n* Provides a 15-year warranty on selected mattresses.\n* Available in 25+ online markets worldwide.\n* Operates 25+ Emma stores across Europe.\n\n### Why Choose Emma Mattress?\n\n#### ✅ Superior Comfort\n\nEmma mattresses are designed to provide excellent support and pressure relief for a comfortable night's sleep.\n\n#### ✅ 100-Night Free Trial\n\nCustomers can try the mattress at home and decide if it suits their needs.\n\n#### ✅ Long-Term Warranty\n\nA 15-year warranty ensures durability and peace of mind.\n\n#### ✅ Advanced Sleep Technology\n\nEmma combines foam and spring technology to improve sleep quality and body support.\n\n### Emma Hybrid Mattress Features\n\nThe Emma Hybrid Mattress includes six comfort layers:\n\n1. Ultra-Dry Cover\n2. Airgocell Foam\n3. HALO Memory Foam\n4. Aeroflex Springs\n5. HRX Support Foam\n6. Support Base Cover\n\nThese layers work together to provide:\n\n* Better airflow\n* Pressure relief\n* Body support\n* Reduced motion transfer\n\n### Popular Emma Mattress Models\n\n* Emma Original\n* Emma Hybrid\n* Emma Black\n* Emma Wave II\n* Emma Eden\n\n### Current Offers\n\n* Up to 55% OFF on selected mattresses.\n* Additional savings through promotional or influencer codes.\n* Premium comfort at attractive prices.\n\n### Conclusion\n\nEmma Mattress has grown from a German startup into a globally trusted sleep brand. With innovative mattress technology, a 100-night trial, and a 15-year warranty, Emma continues to help millions of people enjoy better sleep every night.",
+      "summary": "Discover how Emma Mattress combines advanced sleep tech, multi-layer comfort, and consumer-centric free trials to revolutionize sleep worldwide.",
+      "featuredImage": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&q=80&w=800",
+      "authorId": "u-admin",
+      "authorName": "Abinash G.",
+      "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "categories": [
+        "Wellness",
+        "Productivity"
+      ],
+      "tags": [
+        "Better Sleep",
+        "Emma Mattress",
+        "Wellness",
+        "Comfort"
+      ],
+      "status": "published",
+      "readTime": 3,
+      "likes": [],
+      "viewsCount": 462,
+      "commentsCount": 0,
+      "createdAt": "2026-06-08T10:31:42.765Z",
+      "updatedAt": "2026-06-08T10:31:42.765Z"
+    },
+    {
+      "id": "a1",
+      "slug": "the-future-of-generative-ai-from-prompts-to-agents",
+      "title": "The Future of Generative AI: From Prompts to Autonomous Agents",
+      "subtitle": "The paradigm is shifting from chatbots that answer questions to agents that accomplish complex workflows.",
+      "content": "### Introduction\n\nWe are currently witnessing the second wave of generative AI. Short, basic prompts that generate isolated responses are quickly becoming a thing of the past. The true power of next-generation artificial intelligence resides in **autonomous workflows** and **multi-agent systems**.\n\n### Why Single Prompts Fail\nInitially, we viewed AI as a direct conversational companion—you ask a question, and it answers. However, real-world tasks are highly complex, multi-phased, and require constant evaluation. Asking a chatbot to \"build an online shop\" fails because it lacks:\n* State management and planning\n* Native testing loops\n* Error-correcting strategies\n\n> \"The difference between traditional Large Language Models and Agentic Systems is the shift from single-step generation to iterative correction loop.\"\n\n### Inside the Agentic Loop\nAn autonomous agent operates in a cyclical pattern of reasoning and action:\n1. **Planning**: Decoupling a massive task into sequential smaller goals.\n2. **Execution**: Running APIs, writing code, or loading documentation.\n3. **Observation & Evaluation**: Compiling code, linting outputs, and catching run-time errors.\n4. **Correction**: Updating the plan dynamically when a step fails.\n\n```typescript\ninterface IntelligentAgent {\n  name: string;\n  role: string;\n  thinkAndAct(goal: string): Promise<ExecutionSummary>;\n}\n```\n\n### A New Developer Experience\nWithin tools like Google AI Studio, developers are moving towards co-creation. The AI is no longer a code autocompleter; it is a full-fledged agent capable of spinning up Express servers, running integration tests, and fixing bugs autonomously. This raises the leverage of individual creators to unprecedented heights.",
+      "summary": "An analytical deep dive into autonomous AI agents, multi-agent frameworks, and how the developer experience is shifting towards automated execution loops.",
+      "featuredImage": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800",
+      "authorId": "u1",
+      "authorName": "Sarah Jenkins",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
+      "categories": [
+        "Technology",
+        "AI"
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Software Engineering",
+        "Autonomous Agents"
+      ],
+      "status": "published",
+      "readTime": 1,
+      "likes": [
+        "u-admin",
+        "u2"
+      ],
+      "viewsCount": 1250,
+      "commentsCount": 2,
+      "createdAt": "2026-06-03T12:31:42.765Z",
+      "updatedAt": "2026-06-03T12:31:42.765Z"
+    },
+    {
+      "id": "a2",
+      "slug": "why-minimalist-design-wins-the-ux-war",
+      "title": "Why Minimalist Design is the Secret to Absolute User Satisfaction",
+      "subtitle": "True craftsmanship is not about adding features; it is about stripping away the non-essential components.",
+      "content": "### The Cult of Noise\n\nEvery day, we are bombarded by hyperactive interfaces, auto-playing video banners, floating notification drawers, and constant pop-ups demanding feedback. Modern product design has succumbed to feature-creep.\n\nBut why do websites like Pinterest, Google Search, and Apple maintain their absolute dominance and visual charm? Because they prioritize **negative space** and **architectural honesty**.\n\n### The Psychology of Minimal Design\nWhen a user opens a screen, they have a limited budget of cognitive energy. Every color shade, borders grid, and text category depletes that budget.\n* **Low Visual Noise** decreases mental fatigue.\n* **Typographic Hierarchy** establishes a natural reading flow.\n* **White Space** channels focusing energy precisely to the main value offering.\n\n> \"Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.\" — Antoine de Saint-Exupéry\n\n### Practical Rules for Minimalist Web Aesthetics\n1. **The 60-30-10 Color Rule**: 60% dominant light color (off-whites/slate backgrounds), 30% structural secondary color (deep charcoal), 10% high-contrast accent color (e.g., emerald green or deep royal blue).\n2. **Decouple Spacing**: Avoid generic layouts. Use varying margin gaps to group elements logically.\n3. **Typography First**: A gorgeous layout with beautiful Inter display lines paired with soft Lora serif reading columns creates an luxurious reading vibe. Only include icons when they are strictly informative.\n\n### Conclusion\nMinimalism is not about empty screens; it is about high-intensity focus. By reducing options, we amplify the quality of interactions.",
+      "summary": "Explore the psychological advantages of minimalist user interfaces and practical layout styling guidelines to build gorgeous, low-fatigue applications.",
+      "featuredImage": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=800",
+      "authorId": "u-admin",
+      "authorName": "Abinash G.",
+      "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "categories": [
+        "Design",
+        "Productivity"
+      ],
+      "tags": [
+        "UI/UX",
+        "Design Patterns",
+        "Minimalism"
+      ],
+      "status": "published",
+      "readTime": 6,
+      "likes": [
+        "u1"
+      ],
+      "viewsCount": 845,
+      "commentsCount": 1,
+      "createdAt": "2026-06-05T12:31:42.765Z",
+      "updatedAt": "2026-06-05T12:31:42.765Z"
+    },
+    {
+      "id": "a3",
+      "slug": "the-art-of-writing-code-for-humans",
+      "title": "The Art of Writing Code for Humans, Not Compilers",
+      "subtitle": "Any fool can write code that a computer understands. Good programmers write code that humans can understand.",
+      "content": "### The Compiler Doesn't Care\n\nComputers do not care about your naming strategies, module separations, or code comments. A compiled executable is just zeroes and ones. \n\nAs developers, we write files primarily for **other developers**—and our future selves. Clean code is a fundamental sign of professional respect to your teammates.\n\n### Key Tenets of Human-Readable Code\n\n#### 1. Self-Documenting Naming\nAvoid abstract, cryptic contractions. Names should carry clear semantic weight.\n\n```typescript\n// ❌ Cryptic\nconst d = fn(usr, true);\n\n// ✅ Self-explanatory\nconst activatedUser = activateUserAccount(userProfile);\n```\n\n#### 2. Functions Should Do One Thing Very Well\nIf a function parses a CSV, validates emails, saves to MongoDB, AND schedules an email alert, it violates the Single Responsibility Principle. Split them:\n\n```typescript\nasync function handleUserUpload(filePath: string) {\n  const parsedData = await parseCSV(filePath);\n  const validUsers = filterValidEmails(parsedData);\n  await saveUsersToDatabase(validUsers);\n}\n```\n\n#### 3. Avoid Cleverness\nMany developers use complex nested turnaries, heavy bitwise operations, or intricate inline arrow combinations just to save three lines of code. Clever code is difficult to debug and maintain. Choose clarity over clever tricks.\n\n### Summary\nWrite code so clearly that a junior engineer can read it like a novel. Elegant abstractions, defensive comments only where design decisions warrant explaining, and uniform formatting make codebase development highly rewarding.",
+      "summary": "Principles of clean code, naming conventions, functions composition, and why readability is the most critical metric of software projects.",
+      "featuredImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
+      "authorId": "u2",
+      "authorName": "Alex Rivera",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "categories": [
+        "Software Engineering"
+      ],
+      "tags": [
+        "Clean Code",
+        "TypeScript",
+        "Web Development"
+      ],
+      "status": "published",
+      "readTime": 4,
+      "likes": [
+        "u-admin"
+      ],
+      "viewsCount": 620,
+      "commentsCount": 1,
+      "createdAt": "2026-06-07T12:31:42.765Z",
+      "updatedAt": "2026-06-07T12:31:42.765Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "articleId": "a1",
+      "authorId": "u-admin",
+      "authorName": "Abinash G.",
+      "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "content": "Absolutely agree, Sarah! The transition from simply talking to prompting agents that can use files and run builds is transforming how we construct products.",
+      "createdAt": "2026-06-04T12:31:42.765Z"
+    },
+    {
+      "id": "c2",
+      "articleId": "a1",
+      "authorId": "u2",
+      "authorName": "Alex Rivera",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "content": "Having state planning in agents is indeed the crucial component. Excellent summary, looking forward to where this paradigm goes!",
+      "createdAt": "2026-06-05T12:31:42.765Z"
+    },
+    {
+      "id": "c3",
+      "articleId": "a2",
+      "authorId": "u1",
+      "authorName": "Sarah Jenkins",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
+      "content": "Antoine de Saint-Exupéry quote is perfect here! This platform is a great example of implementing minimalism.",
+      "createdAt": "2026-06-06T12:31:42.765Z"
+    },
+    {
+      "id": "c4",
+      "articleId": "a3",
+      "authorId": "u-admin",
+      "authorName": "Abinash G.",
+      "authorAvatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "content": "This list is super valuable, Alex. The clever code argument is so true. I always prefer 10 lines of readable code over 2 lines of unreadable magic.",
+      "createdAt": "2026-06-08T00:31:42.765Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": "s1",
+      "email": "newsletter@partner.com",
+      "subscribedAt": "2026-06-08T12:31:42.765Z"
+    }
+  ]
+}

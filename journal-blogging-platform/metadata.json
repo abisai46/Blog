@@ -1,0 +1,6 @@
+{
+  "name": "Journal Blogging Platform",
+  "description": "A full-stack blogging platform featuring draft auto-saving, article liking/bookmarking, user authentication, profile customization, and responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
